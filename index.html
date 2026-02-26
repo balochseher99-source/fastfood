@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FastBite Delivery</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* Navbar */
+nav{
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+    padding:18px;
+    text-align:center;
+    color:white;
+    font-size:26px;
+    font-weight:700;
+    letter-spacing:1px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Hero Section */
+.hero{
+    position:relative;
+    background:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836") center/cover no-repeat;
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.6);
+}
+
+.hero h1{
+    font-size:50px;
+    z-index:1;
+    animation:fadeIn 1.5s ease;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:18px;
+    z-index:1;
+}
+
+.btn{
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+    color:white;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:600;
+    font-size:16px;
+    transition:0.3s;
+    z-index:1;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Container */
+.container{
+    padding:60px 8%;
+}
+
+.category h2{
+    margin-bottom:25px;
+    font-size:28px;
+    color:#333;
+    border-left:5px solid #ff4b2b;
+    padding-left:10px;
+}
+
+.items{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* Card Design */
+.card{
+    width:260px;
+    border-radius:20px;
+    overflow:hidden;
+    backdrop-filter:blur(10px);
+    background:white;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.4s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px 0 5px;
+}
+
+.card p{
+    font-weight:600;
+    color:#ff4b2b;
+}
+
+.order-btn{
+    background:linear-gradient(135deg,#ff416c,#ff4b2b);
+    color:white;
+    border:none;
+    padding:10px 20px;
+    margin:15px 0 20px;
+    cursor:pointer;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.order-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    font-size:14px;
+}
+
+/* Animation */
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .hero h1{
+        font-size:32px;
+    }
+    .items{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>🍔 FastBite Online Delivery</nav>
+
+<div class="hero">
+<h1>Fast Delivery • Fresh Food • Online Order</h1>
+<p>Order your favorite meals in minutes!</p>
+<button class="btn">Order Now</button>
+</div>
+
+<div class="container">
+
+<div class="category">
+<h2>🍕 Fast Food</h2>
+<div class="items">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd">
+<h3>Burger</h3>
+<p>₹350</p>
+<button class="order-btn">Order</button>
+</div>
+
+<div class="card">
+<img src="download (1).jfif">
+<h3>Pizza</h3>
+<p>₹550</p>
+<button class="order-btn">Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="category">
+<h2>🍰 Desserts</h2>
+<div class="items">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587">
+<h3>Chocolate Cake</h3>
+<p>₹320</p>
+<button class="order-btn">Order</button>
+</div>
+
+<div class="card">
+<img src="download (2).jfif">
+<h3>Ice Cream</h3>
+<p>₹250</p>
+<button class="order-btn">Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="category">
+<h2>🥗 Healthy Food</h2>
+<div class="items">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+<h3>Salad Bowl</h3>
+<p>₹200</p>
+<button class="order-btn">Order</button>
+</div>
+
+<div class="card">
+<img src="download (5).jfif">
+<h3>Healthy Wrap</h3>
+<p>₹150</p>
+<button class="order-btn">Order</button>
+</div>
+
+</div>
+</div>
+
+</div>
+
+<footer>
+⚡ Fast Delivery in 30 Minutes | © 2026 FastBite
+</footer>
+
+</body>
+</html>
